@@ -1,0 +1,79 @@
+:root {
+  /* Cinematic FC 26 Theme */
+  --bg-deep: #020610;
+  
+  /* Solid Accents */
+  --cyan-main: #00f0ff;
+  --cyan-dark: #008b94;
+  --gold-main: #ffcc00;
+  --gold-dark: #cc9900;
+  --red-accent: #ff2a2a;
+  
+  /* Text */
+  --text-main: #ffffff;
+  --text-muted: #8b9bb4;
+  --text-dark: #111;
+  
+  /* Fonts */
+  --font-display: 'Teko', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box; /* Prevents padding from causing overflow */
+}
+
+html {
+  /* NATIVE SMOOTH SCROLL */
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px; /* Perfectly offsets the fixed header */
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-deep);
+  background-image: linear-gradient(110deg, rgba(0, 240, 255, 0.1) 0%, rgba(2, 6, 16, 0.95) 30%, rgba(2, 6, 16, 1) 100%);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  
+  /* CRITICAL FIX: 'clip' hides overflow but allows native smooth scroll to work! */
+  overflow-x: clip; 
+  width: 100%;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Global Button Styles */
+.btn-solid {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 4vw, 28px);
+  font-weight: 600;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.cyan-btn { background: var(--cyan-main); color: var(--text-dark); }
+.cyan-btn:hover { background: #fff; box-shadow: 0 0 15px var(--cyan-main); }
+
+.gold-btn { background: var(--gold-main); color: var(--text-dark); }
+.gold-btn:hover { background: #fff; box-shadow: 0 0 15px var(--gold-main); }

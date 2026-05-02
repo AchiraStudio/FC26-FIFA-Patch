@@ -1,0 +1,30 @@
+.snippets-cinematic {
+  padding: 4rem 0; background-color: #000;
+}
+
+.dev-terminal {
+  border: 2px solid #333; background: #050505;
+  max-width: 800px; margin: 0 auto; width: 100%;
+}
+
+.terminal-header {
+  background: #111; border-bottom: 2px solid #333;
+  padding: 10px 15px; display: flex; justify-content: space-between;
+  font-family: var(--font-display); font-size: 18px;
+  color: var(--cyan-main); letter-spacing: 1px;
+}
+
+.term-status { color: #00ff00; }
+
+.terminal-body {
+  padding: 1.5rem; overflow-x: auto; /* Keeps code from breaking container */
+}
+
+.terminal-body pre {
+  margin: 0; font-family: monospace; font-size: 14px; line-height: 1.5; color: #fff;
+}
+
+.comment { color: #666; }
+.keyword { color: var(--gold-main); }
+.value { color: var(--cyan-main); }
+.string { color: var(--red-accent); }
