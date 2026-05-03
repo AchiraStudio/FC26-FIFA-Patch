@@ -2,9 +2,10 @@ import './Features.css';
 
 export default function Features() {
   const features = [
-    { id: '01', title: '50+ EXPANDED NATIONS', desc: 'Seamlessly integrated into the core database with full authentic rosters and custom kits.' },
-    { id: '02', title: '48-TEAM FORMAT', desc: 'The true modern World Cup experience from group stages to the global final.' },
-    { id: '03', title: 'HD TEXTURES & CRESTS', desc: '4K kits, custom crests, and dynamic UI elements built for next-gen displays.' },
+    { id: '01', title: 'ALL 212 FIFA NATIONS', desc: 'Seamlessly integrated into the core database with full authentic rosters and custom kits.' },
+    { id: '02', title: '64-TEAM FORMAT', desc: 'The true modern World Cup experience from group stages to the global final.' },
+    { id: '03', title: 'MORE THAN 9000+ PLAYERS ADDED', desc: 'More players have been added to give a better squad depth for smaller countries' },
+    { id: '04', title: '1000+ WONDERKIDS', desc: 'Added 5 wonderkids per country to give a bright future for smaller countries (But with small ovr)' },
   ];
 
   return (
