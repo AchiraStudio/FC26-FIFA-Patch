@@ -3,6 +3,15 @@ import './Hero.css';
 export default function Hero() {
   return (
     <section className="hero-cinematic">
+      <video 
+        className="hero-video-bg" 
+        autoPlay 
+        loop 
+        muted 
+        playsInline
+      >
+        <source src="/video/background.mp4" type="video/mp4" />
+      </video>
       <div className="container hero-grid">
         <div className="hero-visual">
           <img src="/src/assets/patch-logo.png" alt="FC 26 Patch" className="hero-character-img" />
